@@ -97,8 +97,9 @@ iOSInjectionProject/
 *.swo
 *~
 
-# Documentation and text files
+# Documentation and text files (except README)
 *.md
+!README.md
 *.txt
 Documentation/
 AUDIT*.md
@@ -113,3 +114,7 @@ StatsMonitor 2025-*/
 
 # Scripts
 *.sh
+
+# Screenshots are allowed
+!screenshots/
+!screenshots/*.png
