@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "self:">
+   </FileRef>
+   <FileRef
+      location = "group:APP_ICON_GUIDE.md">
+   </FileRef>
+   <FileRef
+      location = "group:AppIconGenerator.swift">
+   </FileRef>
+   <FileRef
+      location = "group:AppIconPreviewView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:LOGO_GUIDE.md">
+   </FileRef>
+   <FileRef
+      location = "group:EnhancedCPUChartView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:EnhancedMemoryChartView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:EnhancedNetworkChartView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:ENHANCED_GRAPHS_GUIDE.md">
+   </FileRef>
+   <FileRef
+      location = "group:NOUVEAUX_GRAPHIQUES_RESUME.md">
+   </FileRef>
+   <FileRef
+      location = "group:PreferencesView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:MENU_CONTEXTUEL_GUIDE.md">
+   </FileRef>
+</Workspace>
